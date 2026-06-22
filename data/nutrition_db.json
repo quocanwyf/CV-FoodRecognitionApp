@@ -1,0 +1,177 @@
+{
+  "pizza": {
+    "calories_per_100g": 266,
+    "protein_g": 11,
+    "carb_g": 33,
+    "fat_g": 10,
+    "typical_serving_g": 200
+  },
+  "hamburger": {
+    "calories_per_100g": 295,
+    "protein_g": 17,
+    "carb_g": 24,
+    "fat_g": 14,
+    "typical_serving_g": 180
+  },
+  "sushi": {
+    "calories_per_100g": 150,
+    "protein_g": 6,
+    "carb_g": 27,
+    "fat_g": 1,
+    "typical_serving_g": 120
+  },
+  "ramen": {
+    "calories_per_100g": 88,
+    "protein_g": 4,
+    "carb_g": 12,
+    "fat_g": 2,
+    "typical_serving_g": 400
+  },
+  "tacos": {
+    "calories_per_100g": 226,
+    "protein_g": 10,
+    "carb_g": 22,
+    "fat_g": 11,
+    "typical_serving_g": 150
+  },
+  "pho": {
+    "calories_per_100g": 70,
+    "protein_g": 5,
+    "carb_g": 9,
+    "fat_g": 1,
+    "typical_serving_g": 450
+  },
+  "fried_rice": {
+    "calories_per_100g": 163,
+    "protein_g": 4,
+    "carb_g": 27,
+    "fat_g": 4,
+    "typical_serving_g": 250
+  },
+  "spring_rolls": {
+    "calories_per_100g": 220,
+    "protein_g": 6,
+    "carb_g": 28,
+    "fat_g": 9,
+    "typical_serving_g": 100
+  },
+  "dumplings": {
+    "calories_per_100g": 170,
+    "protein_g": 7,
+    "carb_g": 24,
+    "fat_g": 5,
+    "typical_serving_g": 150
+  },
+  "gyoza": {
+    "calories_per_100g": 190,
+    "protein_g": 8,
+    "carb_g": 22,
+    "fat_g": 7,
+    "typical_serving_g": 120
+  },
+  "ice_cream": {
+    "calories_per_100g": 207,
+    "protein_g": 4,
+    "carb_g": 24,
+    "fat_g": 11,
+    "typical_serving_g": 100
+  },
+  "donuts": {
+    "calories_per_100g": 452,
+    "protein_g": 5,
+    "carb_g": 51,
+    "fat_g": 25,
+    "typical_serving_g": 60
+  },
+  "cheesecake": {
+    "calories_per_100g": 321,
+    "protein_g": 6,
+    "carb_g": 26,
+    "fat_g": 22,
+    "typical_serving_g": 100
+  },
+  "waffles": {
+    "calories_per_100g": 291,
+    "protein_g": 8,
+    "carb_g": 37,
+    "fat_g": 12,
+    "typical_serving_g": 130
+  },
+  "caesar_salad": {
+    "calories_per_100g": 120,
+    "protein_g": 5,
+    "carb_g": 8,
+    "fat_g": 8,
+    "typical_serving_g": 200
+  },
+  "caprese_salad": {
+    "calories_per_100g": 110,
+    "protein_g": 7,
+    "carb_g": 4,
+    "fat_g": 8,
+    "typical_serving_g": 180
+  },
+  "sashimi": {
+    "calories_per_100g": 130,
+    "protein_g": 22,
+    "carb_g": 0,
+    "fat_g": 4,
+    "typical_serving_g": 100
+  },
+  "steak": {
+    "calories_per_100g": 271,
+    "protein_g": 26,
+    "carb_g": 0,
+    "fat_g": 18,
+    "typical_serving_g": 200
+  },
+  "omelette": {
+    "calories_per_100g": 154,
+    "protein_g": 11,
+    "carb_g": 1,
+    "fat_g": 12,
+    "typical_serving_g": 150
+  },
+  "pancakes": {
+    "calories_per_100g": 227,
+    "protein_g": 6,
+    "carb_g": 31,
+    "fat_g": 9,
+    "typical_serving_g": 120
+  },
+  "spaghetti_bolognese": {
+    "calories_per_100g": 130,
+    "protein_g": 8,
+    "carb_g": 14,
+    "fat_g": 5,
+    "typical_serving_g": 350
+  },
+  "club_sandwich": {
+    "calories_per_100g": 230,
+    "protein_g": 12,
+    "carb_g": 24,
+    "fat_g": 9,
+    "typical_serving_g": 200
+  },
+  "paella": {
+    "calories_per_100g": 170,
+    "protein_g": 10,
+    "carb_g": 22,
+    "fat_g": 4,
+    "typical_serving_g": 300
+  },
+  "takoyaki": {
+    "calories_per_100g": 200,
+    "protein_g": 8,
+    "carb_g": 23,
+    "fat_g": 8,
+    "typical_serving_g": 120
+  },
+  "chocolate_cake": {
+    "calories_per_100g": 371,
+    "protein_g": 5,
+    "carb_g": 50,
+    "fat_g": 17,
+    "typical_serving_g": 100
+  }
+}

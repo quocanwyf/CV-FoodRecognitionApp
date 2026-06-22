@@ -1,0 +1,110 @@
+[
+  {
+    "file": "combo_10_pho_paella_fried_rice.jpg",
+    "n_boxes_detected": 0,
+    "fallback": true,
+    "top1_labels": [
+      "tacos"
+    ],
+    "inference_ms": 534.2
+  },
+  {
+    "file": "combo_1_club_sandwich_caprese_salad.jpg",
+    "n_boxes_detected": 1,
+    "fallback": false,
+    "top1_labels": [
+      "club_sandwich"
+    ],
+    "inference_ms": 165.1
+  },
+  {
+    "file": "combo_2_fried_rice_paella.jpg",
+    "n_boxes_detected": 0,
+    "fallback": true,
+    "top1_labels": [
+      "fried_rice"
+    ],
+    "inference_ms": 71.0
+  },
+  {
+    "file": "combo_3_spring_rolls_steak.jpg",
+    "n_boxes_detected": 2,
+    "fallback": false,
+    "top1_labels": [
+      "steak",
+      "spring_rolls"
+    ],
+    "inference_ms": 93.9
+  },
+  {
+    "file": "combo_4_chocolate_cake_takoyaki.jpg",
+    "n_boxes_detected": 2,
+    "fallback": false,
+    "top1_labels": [
+      "chocolate_cake",
+      "takoyaki"
+    ],
+    "inference_ms": 104.9
+  },
+  {
+    "file": "combo_5_pancakes_cheesecake.jpg",
+    "n_boxes_detected": 2,
+    "fallback": false,
+    "top1_labels": [
+      "cheesecake",
+      "pancakes"
+    ],
+    "inference_ms": 95.8
+  },
+  {
+    "file": "combo_6_dumplings_sushi_donuts.jpg",
+    "n_boxes_detected": 1,
+    "fallback": false,
+    "top1_labels": [
+      "dumplings"
+    ],
+    "inference_ms": 73.2
+  },
+  {
+    "file": "combo_7_waffles_ice_cream_pho.jpg",
+    "n_boxes_detected": 0,
+    "fallback": true,
+    "top1_labels": [
+      "waffles"
+    ],
+    "inference_ms": 68.8
+  },
+  {
+    "file": "combo_8_dumplings_cheesecake_sushi.jpg",
+    "n_boxes_detected": 1,
+    "fallback": false,
+    "top1_labels": [
+      "cheesecake"
+    ],
+    "inference_ms": 65.7
+  },
+  {
+    "file": "combo_9_donuts_pancakes_pho.jpg",
+    "n_boxes_detected": 3,
+    "fallback": false,
+    "top1_labels": [
+      "donuts",
+      "omelette",
+      "pho"
+    ],
+    "inference_ms": 205.0
+  },
+  {
+    "file": "1000016.jpg",
+    "test_type": "single_food_regression",
+    "true_class": "caesar_salad",
+    "n_boxes_detected": 1,
+    "top1_label": "caesar_salad",
+    "inference_ms": 104.8
+  },
+  {
+    "test_type": "blank_image_edge_case",
+    "fallback": true,
+    "inference_ms": 89.6
+  }
+]
